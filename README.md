@@ -1,33 +1,87 @@
+<div align="center">
+
+<img src="Launcher/Resources/Drawable/smapi_icon.png" width="128" alt="SMAPI icon">
+
 # SMAPI Launcher
 
-<div align="center">
-<img width="280" alt="Screenshot_20261109_125334" src="https://github.com/user-attachments/assets/6d27ae63-ef81-4270-8cdc-e64e426155b6" />
+**Stardew Valley + SMAPI, running natively on Android — no PC required.**
+
+[![Platform](https://img.shields.io/badge/Android-9%2B%20%C2%B7%20arm64-3ddc84?style=flat-square&logo=android&logoColor=white)](https://github.com/NRTnarathip/SMAPI-Android-Launcher/wiki/How-To-Install-SMAPI)
+[![.NET](https://img.shields.io/badge/.NET-9-512bd4?style=flat-square&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com)
+[![License](https://img.shields.io/badge/license-GPL--3.0-blue?style=flat-square)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-SMAPI%20Thailand-5865f2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/invite/ETtycvcJjr)
+
+<a href="https://github.com/keyarr/SMAPILoader/releases/latest">
+  <img src="https://img.shields.io/badge/Download%20APK-latest%20release-2ea44f?style=for-the-badge" alt="Download APK" height="44">
+</a>
+
 </div>
 
-# Fork Notice
-This is a fork of [NRTnarathip/SMAPILoader](https://github.com/NRTnarathip/SMAPILoader). I am not affiliated with the original author or with the owners of the official SMAPI Thailand discord server.
+<br>
 
-I removed the unnecessary Play Store split-APK check because it rejected my game installed outside the Play Store via Aurora Store with microG. 
+<p align="center">
+  <img src="Launcher/docs/images/home.png" width="320" alt="SMAPI Launcher home screen showing launcher, game and SMAPI status">
+</p>
+
+## Fork Notice
+
+This is a fork of [NRTnarathip/SMAPI-Android-Launcher](https://github.com/NRTnarathip/SMAPI-Android-Launcher). I am not affiliated with the original author or with the owners of the official SMAPI Thailand Discord server.
+
+I removed the unnecessary Play Store split-APK check because it rejected my game installed outside the Play Store via Aurora Store with microG.
 
 The launcher now accepts the game package when installed and falls back to the base APK when the expected split APKs are missing.
 
-## Grab the SMAPI .zip on the official Server SMAPI Thailand
-https://discord.com/invite/ETtycvcJjr
+## About
 
-# 🌟 Key Features
-- Mod Manager
-- Share Log by 1 click
-- Update SMAPI or Launcher by 1 click, without Uninstall any SMAPI or Launcher
-- No need install new game apk
-- Supports the game installed from Play Store, Galaxy Store, or externally (e.g. Aurora Store/microG)
-- Support device 64bit only
+This is an SMAPI Android Launcher that runs **Stardew Valley with SMAPI mods** directly on your device.
 
-# 🍕 Upcoming Feature
-- Save Import & Export
+It clones the installed game, extracts its assemblies, applies Harmony patches,
+and boots a custom Mono runtime — all from a small Material 3 interface. No modified game APK, no PC,
+no reinstalling the game.
 
-# How To Install Wiki
-https://github.com/NRTnarathip/SMAPILoader/wiki/How-To-Install-SMAPI
+> [!NOTE]
+> This fork supports Stardew Valley installed from the **Play Store**, **Galaxy Store**, or externally (e.g. **Aurora Store/microG**), falling back to the base APK when split APKs are missing.
 
-# Special Thanks
-- Eky-Team for creating guides and resources to patch .NET 8 to .NET 9
-- Pathoschild for support, guidance, and the community
+## Features
+
+| Feature | What it does |
+|---------|--------------|
+| **One-tap launch** | Patches and launches the game with SMAPI in a single press. |
+| **Mod Manager** | Enable/disable, sort, search and delete mods. Edit `config.json` with a built-in tree editor. |
+| **Log viewer** | Severity filters, paged view and **one-click upload to [smapi.io/log](https://smapi.io/log)**. |
+| **SMAPI updates** | Check, download and reinstall the latest SMAPI without uninstalling anything. |
+| **Launcher updates** | Built-in checker tells you when a newer launcher release is available. |
+| **Status panel** | Launcher, game and SMAPI versions, build codes and install state at a glance. |
+| **Themes** | Dark and festive Christmas palettes. |
+
+## Requirements
+
+- Android **9.0 (API 28)** or newer
+- **64-bit** device (`arm64-v8a`) — 32-bit devices are not supported
+- Stardew Valley installed from the **Play Store**, **Galaxy Store**, or externally (e.g. **Aurora Store/microG**)
+
+## Install
+
+1. Download the latest APK from the [Releases page](https://github.com/keyarr/SMAPILoader/releases/latest).
+2. Install it, then open **Launcher**.
+3. Tap **Download SMAPI** -> **Install** on the SMAPI card, and **Play Game**.
+
+Full walkthrough with screenshots: **[How To Install SMAPI](https://github.com/NRTnarathip/SMAPI-Android-Launcher/wiki/How-To-Install-SMAPI)**
+
+<sub>Building from source or working on the launcher? See [Launcher/docs/building.md](Launcher/docs/building.md).</sub>
+
+## Community & credits
+
+- **[SMAPI Thailand & Global Discord](https://discord.com/invite/ETtycvcJjr)** — support and modding chat
+- Thanks to **Eky-Team** for the guides and resources on patching .NET 8 to .NET 9
+- Thanks to **Pathoschild** for SMAPI, guidance and the Stardew modding community
+
+## Star History
+
+<a href="https://star-history.com/#NRTnarathip/SMAPI-Android-Launcher&Date">
+  <img src="https://api.star-history.com/svg?repos=NRTnarathip/SMAPI-Android-Launcher&type=Date" alt="Star History Chart" width="640">
+</a>
+
+## License
+
+[GNU General Public License v3.0](LICENSE)
