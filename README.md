@@ -4,7 +4,7 @@
 
 # SMAPI Launcher
 
-**Stardew Valley + SMAPI, running natively on Android — no PC required.**
+**Stardew Valley + SMAPI, running natively on Android, no PC required.**
 
 [![Platform](https://img.shields.io/badge/Android-9%2B%20%C2%B7%20arm64-3ddc84?style=flat-square&logo=android&logoColor=white)](https://github.com/NRTnarathip/SMAPI-Android-Launcher/wiki/How-To-Install-SMAPI)
 [![.NET](https://img.shields.io/badge/.NET-9-512bd4?style=flat-square&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com)
@@ -40,7 +40,7 @@ and boots a custom Mono runtime — all from a small Material 3 interface. No mo
 no reinstalling the game.
 
 > [!NOTE]
-> This fork supports Stardew Valley installed from the **Play Store**, **Galaxy Store**, or externally (e.g. **Aurora Store/microG**), falling back to the base APK when split APKs are missing.
+> This fork supports Stardew Valley installed from the **Play Store**, or externally, falling back to the base APK when split APKs are missing.
 
 ## Features
 
@@ -57,8 +57,9 @@ no reinstalling the game.
 ## Requirements
 
 - Android **9.0 (API 28)** or newer
-- **64-bit** device (`arm64-v8a`) — 32-bit devices are not supported
-- Stardew Valley installed from the **Play Store**, **Galaxy Store**, or externally (e.g. **Aurora Store/microG**)
+- **64-bit** device (`arm64-v8a`)
+- 32-bit devices are not supported
+- Stardew Valley installed from the **Play Store**, or **externally**
 
 ## Install
 
